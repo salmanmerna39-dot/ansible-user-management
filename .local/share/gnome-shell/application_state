@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="org.gnome.Nautilus.desktop" score="52" last-seen="1782317628"/>
+    <application id="org.gnome.Settings.desktop" score="264" last-seen="1782310857"/>
+    <application id="gnome-initial-setup.desktop" score="381" last-seen="1782140111"/>
+    <application id="snap-store_snap-store.desktop" score="3" last-seen="1782224906"/>
+    <application id="firefox_firefox.desktop" score="148" last-seen="1782315153"/>
+    <application id="net.nokyan.Resources.desktop" score="1" last-seen="1782141021"/>
+    <application id="org.gnome.Ptyxis.desktop" score="24752" last-seen="1782317627"/>
+    <application id="org.gnome.TextEditor.desktop" score="5" last-seen="1782228191"/>
+  </context>
+</application-state>

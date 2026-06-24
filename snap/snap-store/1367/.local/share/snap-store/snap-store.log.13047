@@ -1,0 +1,12 @@
+2026-06-22 15:23:55.365855 ERROR error_observer: Provider StreamProvider<List<Snap>>#e84b0(Instance of 'SnapSearchParameters') failed
+	SnapdException: SnapdException(kind: null, message: cannot get nonce from store: Post "https://api.snapcraft.io/api/v1/snaps/auth/nonces": dial tcp: lookup api.snapcraft.io on 127.0.0.53:53: server misbehaving, status: Internal Server Error, statusCode: 500)
+2026-06-22 15:24:27.672935 ERROR error_observer: Provider StreamProvider<List<Snap>>#a4368(Instance of 'SnapSearchParameters') failed
+	SnapdException: SnapdException(kind: null, message: cannot get nonce from store: Post "https://api.snapcraft.io/api/v1/snaps/auth/nonces": dial tcp: lookup api.snapcraft.io on 127.0.0.53:53: server misbehaving, status: Internal Server Error, statusCode: 500)
+2026-06-22 15:24:59.955211 ERROR error_observer: Provider StreamProvider<List<Snap>>#c340f(Instance of 'SnapSearchParameters') failed
+	SnapdException: SnapdException(kind: null, message: cannot get nonce from store: Post "https://api.snapcraft.io/api/v1/snaps/auth/nonces": dial tcp: lookup api.snapcraft.io on 127.0.0.53:53: server misbehaving, status: Internal Server Error, statusCode: 500)
+2026-06-22 15:25:32.194257 ERROR error_observer: Provider StreamProvider<List<Snap>>#976c9(Instance of 'SnapSearchParameters') failed
+	SnapdException: SnapdException(kind: null, message: cannot get nonce from store: Post "https://api.snapcraft.io/api/v1/snaps/auth/nonces": dial tcp: lookup api.snapcraft.io on 127.0.0.53:53: server misbehaving, status: Internal Server Error, statusCode: 500)
+2026-06-22 15:26:04.477028 ERROR error_observer: Provider StreamProvider<List<Snap>>#0ec3e(Instance of 'SnapSearchParameters') failed
+	SnapdException: SnapdException(kind: null, message: cannot get nonce from store: Post "https://api.snapcraft.io/api/v1/snaps/auth/nonces": dial tcp: lookup api.snapcraft.io on 127.0.0.53:53: server misbehaving, status: Internal Server Error, statusCode: 500)
+2026-06-22 15:26:49.475058 ERROR error_observer: Provider StreamProvider<List<Snap>>#39b44(Instance of 'SnapSearchParameters') failed
+	SnapdException: SnapdException(kind: null, message: cannot get nonce from store: Post "https://api.snapcraft.io/api/v1/snaps/auth/nonces": dial tcp: lookup api.snapcraft.io on 127.0.0.53:53: server misbehaving, status: Internal Server Error, statusCode: 500)

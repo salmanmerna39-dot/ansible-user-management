@@ -1,0 +1,19 @@
+---
+  - name: user management
+    hosts: localhost
+    connection: local
+    become: yes
+
+    tasks:
+      - name: create developers group
+        group:
+          name: developers
+          state: present
+
+      - name: create devuser
+        user:
+          name: devuser
+          shell: /bin/bash
+          groups: developers
+          append: yes
+          state: present
